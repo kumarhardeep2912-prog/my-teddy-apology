@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sorry My Teddy 🧸🥺</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Comic Sans MS', cursive;
+            background: linear-gradient(to right, #fbd3e9, #bb377d);
+            text-align: center;
+            overflow: hidden;
+            color: #444;
+        }
+
+        .card {
+            background: #fffafc;
+            padding: 40px;
+            border-radius: 25px;
+            box-shadow: 0px 15px 40px rgba(0,0,0,0.2);
+            max-width: 600px;
+            margin: 100px auto;
+            position: relative;
+            z-index: 10;
+        }
+
+        h1 {
+            color: #d63384;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.8;
+        }
+
+        .emoji {
+            font-size: 30px;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 16px;
+            border-radius: 15px;
+            border: none;
+            cursor: pointer;
+            margin: 10px;
+        }
+
+        #yesBtn {
+            background-color: #ff4d6d;
+            color: white;
+        }
+
+        #noBtn {
+            background-color: #ccc;
+        }
+
+        #yesBtn:hover {
+            background-color: #c9184a;
+        }
+
+        .floating {
+            position: fixed;
+            font-size: 25px;
+            animation: float 7s linear infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(100vh); opacity: 1; }
+            100% { transform: translateY(-10vh); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+<audio autoplay loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mpeg">
+</audio>
+
+<div class="card">
+    <div class="emoji">🧸💕🧸💕🧸</div>
+    <h1>My Teddy, I'm Really Sorry 🥺🧸</h1>
+
+    <p>
+        My Teddy 🧸🥺,<br><br>
+        I am really really sorry for hurting you 💔  
+        I promise I will never do it again 🥺🥺<br><br>
+        Sorry na yrr… you are sooo special to me 💖  
+        I miss you… I miss us… 🧸💕<br><br>
+        I just wish we could be together and smile again 🥺✨<br><br>
+        Please forgive your pagal ldki 🧸💞<br><br>
+        — Yours forever 💖
+    </p>
+
+    <h3>Will you forgive me, My Teddy? 🥺🧸</h3>
+    <button id="yesBtn" onclick="forgive()">Yes 🧸❤️</button>
+    <button id="noBtn" onmouseover="moveButton()">No 🙈</button>
+
+    <div class="emoji">🧸💕🧸💕🧸</div>
+</div>
+
+<script>
+function forgive() {
+    alert("Yayyy 🧸❤️ Thank you My Teddy! I promise to never hurt you again 🥺 - Vandana 💕");
+}
+
+function moveButton() {
+    var btn = document.getElementById("noBtn");
+    btn.style.position = "absolute";
+    btn.style
